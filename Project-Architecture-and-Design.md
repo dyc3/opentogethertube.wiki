@@ -37,6 +37,13 @@ Add previews can be generated for these queries:
 * Vimeo video URLs
 * Dailymotion video URLs
 
+Video metadata consists of
+
+* title
+* description
+* thumbnail URL
+* length (in seconds)
+
 ## Metadata Retrieval `infoextract.js`
 
 When generating an add preview, video metadata must be obtained. To speed up metadata retrieval and to not waste precious Youtube API quota, all video metadata is cached in postgres.
