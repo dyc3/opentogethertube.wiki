@@ -37,6 +37,23 @@ Add previews can be generated for these queries:
 * Vimeo video URLs
 * Dailymotion video URLs
 
-## Metadata Retrieval
+## Metadata Retrieval `infoextract.js`
 
 When generating an add preview, video metadata must be obtained. To speed up metadata retrieval and to not waste precious Youtube API quota, all video metadata is cached in postgres.
+
+This is the metadata retrieval process for each video.
+
+1. Check cache, if found and no fields are missing, return the metadata.
+2. Obtain missing metadata fields.
+3. Store new metadata in postgres.
+4. Return the metadata.
+
+## Caching
+
+Currently, only video metadata and Youtube search queries are cached.
+
+Youtube search queries are only cached for 24 hours in redis.
+
+Video metadata is refreshed after 30 days if the original cache was more than 7 days ago, otherwise it's refreshed after 7 days. Video metadata is **not** refreshed autonomously, but only after a user requests an add preview that requires the video's metadata.
+
+Youtube playlists and channels are **not** cached.
