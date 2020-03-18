@@ -61,6 +61,6 @@ Currently, only video metadata and Youtube search queries are cached.
 
 Youtube search queries are only cached for 24 hours in redis.
 
-Video metadata is refreshed after 30 days if the original cache was more than 7 days ago, otherwise it's refreshed after 7 days. Video metadata is **not** refreshed autonomously, but only after a user requests an add preview that requires the video's metadata.
+Video metadata is refreshed after 30 days if the original cache was more than 7 days ago, otherwise it's refreshed after 7 days. Video metadata is **not** refreshed autonomously, but only after a user requests an add preview that requires the video's metadata. Video length is not refreshed because that doesn't change.
 
 Youtube playlists and channels are **not** cached.
