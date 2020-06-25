@@ -11,3 +11,7 @@ npm run build
 ```
 npm start
 ```
+You can also specify the port via the `PORT` environment variable.
+```
+PORT=8080 npm start
+```
