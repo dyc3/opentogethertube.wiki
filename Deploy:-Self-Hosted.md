@@ -4,6 +4,4 @@ You have a few options:
 
 * [The easiest method](https://github.com/dyc3/opentogethertube/wiki/Deploy:-Self-Hosted---Easy)
 * [With reverse proxy](https://github.com/dyc3/opentogethertube/wiki/Deploy:-Self-Hosted---Reverse-Proxy)
-* [With postgres]()
-
-TODO: links
+* [With postgres](https://github.com/dyc3/opentogethertube/wiki/Deploy:-Self-Hosted---Postgres)
